@@ -71,8 +71,8 @@ class TestQuadrotorControlStack(unittest.TestCase):
     @unittest.skipUnless(HAS_MUJOCO, "Requires mujoco package")
     def test_16_gate_planner_and_pilot_step(self) -> None:
         map_data = json.loads((REPO_DIR / "config" / "map.json").read_text(encoding="utf-8-sig"))
-        gates = np.asarray(map_data["gates"], dtype=float)
-        self.assertEqual(len(gates), 16)
+        gates = np.asarray(map_data["gates"] if isinstance(map_data, dict) else map_data, dtype=float)
+        self.assertEqual(gates.shape, (16, 5))
         params = json.loads((REPO_DIR / "config" / "parameters.yaml").read_text(encoding="utf-8-sig"))
 
         traj = plan_race_trajectory(gates, use_coord_opt=False)
