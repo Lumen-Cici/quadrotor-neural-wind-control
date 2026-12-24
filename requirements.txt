@@ -1,0 +1,4 @@
+numpy==2.5.5
+mujoco==4.0.1
+pillow>=10
+imageio-ffmpeg>=0.5
