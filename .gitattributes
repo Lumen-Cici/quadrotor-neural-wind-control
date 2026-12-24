@@ -1,0 +1,11 @@
+# Enforce consistent LF line endings across Windows, macOS, and Linux
+# so SHA-256 hashes in platform.json remain identical on every platform.
+*.py text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.csv text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.npz binary
+*.png binary
