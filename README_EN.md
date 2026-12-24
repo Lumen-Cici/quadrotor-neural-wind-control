@@ -1,12 +1,22 @@
-# Quadrotor Neural Wind-Disturbance Rejection & Autonomous Gate Racing
+<div align="center">
 
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![MuJoCo 4.0](https://img.shields.io/badge/Simulator-MuJoCo%204.0-orange.svg)](https://mujoco.org/)
-[![NumPy Only NN](https://img.shields.io/badge/Neural%20Net-Pure%20NumPy%20%2F%20OpenCL-brightgreen.svg)](#key-components)
-[![Official Race: 13/13](https://img.shields.io/badge/Official%20Benchmark-13%2F13%20Finish-success.svg)](#benchmark-results)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+<h1>Quadrotor Neural Wind-Disturbance Rejection &amp; Autonomous Gate Racing</h1>
 
-English | [简体中文](./README.md)
+<p>
+  <a href="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/actions/workflows/ci.yml"><img src="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+"/></a>
+  <a href="https://mujoco.org/"><img src="https://img.shields.io/badge/Simulator-MuJoCo%204.0-EA580C" alt="MuJoCo 4.0"/></a>
+  <img src="https://img.shields.io/badge/Neural%20Net-Pure%20NumPy%20%2F%20OpenCL-10B981" alt="Pure NumPy NN"/>
+  <img src="https://img.shields.io/badge/Official%20Race-13%2F13%20(100%25)-22C55E" alt="13/13 Finish"/>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License"/></a>
+  <a href="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/stargazers"><img src="https://img.shields.io/github/stars/Lumen-Cici/quadrotor-neural-wind-control?style=flat&color=38BDF8" alt="GitHub Stars"/></a>
+</p>
+
+<p>
+  <b>English</b> · <a href="./README.md">简体中文</a> · <a href="./CHANGELOG.md">Changelog</a> · <a href="https://github.com/Lumen-Cici/quadrotor-autonomous-racing">Part 1: 9D DOB-KF Racing</a>
+</p>
+
+</div>
 
 A **MuJoCo 6-DOF** autonomous quadrotor racing and wind-disturbance rejection stack featuring **pure-NumPy neural aerodynamic disturbance prediction**, **decoupled LQR + inverse-dynamics feedforward tracking**, **Minimum-Jerk 16-gate 3D trajectory planning**, and **anti-saturation online time-scaling**—running strictly causally from noisy multi-rate onboard measurements (25 Hz drop-prone position + 50 Hz accelerometer, no wind sensor).
 
@@ -72,6 +82,13 @@ python experiments.py --test-seed 61001
 
 ---
 
+## Companion Series
+
+- **Part 1 — [quadrotor-autonomous-racing](https://github.com/Lumen-Cici/quadrotor-autonomous-racing)**: MuJoCo 3D ring racing with multi-rate 9D DOB-KF, apex-cutting Minimum-Jerk QP, and discrete LQR + inner-loop inverse-dynamics feedforward.
+- **Part 2 — This Repository**: Extends to stochastic wind fields & 16-gate stacked-tower racing with $D_4$-equivariant DAgger + ensemble-distilled neural wind prediction and anti-saturation online time-scaling.
+
+---
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) — If you found the architecture or ablation study useful, consider giving it a ⭐!

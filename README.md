@@ -1,12 +1,22 @@
-# Quadrotor Neural Wind-Disturbance Rejection & Autonomous Gate Racing
+<div align="center">
 
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![MuJoCo 4.0](https://img.shields.io/badge/Simulator-MuJoCo%204.0-orange.svg)](https://mujoco.org/)
-[![NumPy Only NN](https://img.shields.io/badge/Neural%20Net-Pure%20NumPy%20%2F%20OpenCL-brightgreen.svg)](#%E6%A0%B8%E5%BF%83%E6%96%B9%E6%B3%95)
-[![Official Race: 13/13](https://img.shields.io/badge/Official%20Benchmark-13%2F13%20Finish-success.svg)](#%E6%A0%B8%E5%BF%83%E5%AE%9E%E9%AA%8C%E7%BB%93%E6%9E%9C)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+<h1>Quadrotor Neural Wind-Disturbance Rejection &amp; Autonomous Gate Racing</h1>
 
-[English](./README_EN.md) | 简体中文
+<p>
+  <a href="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/actions/workflows/ci.yml"><img src="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+"/></a>
+  <a href="https://mujoco.org/"><img src="https://img.shields.io/badge/Simulator-MuJoCo%204.0-EA580C" alt="MuJoCo 4.0"/></a>
+  <img src="https://img.shields.io/badge/Neural%20Net-Pure%20NumPy%20%2F%20OpenCL-10B981" alt="Pure NumPy NN"/>
+  <img src="https://img.shields.io/badge/Official%20Race-13%2F13%20(100%25)-22C55E" alt="13/13 Finish"/>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-F59E0B" alt="MIT License"/></a>
+  <a href="https://github.com/Lumen-Cici/quadrotor-neural-wind-control/stargazers"><img src="https://img.shields.io/github/stars/Lumen-Cici/quadrotor-neural-wind-control?style=flat&color=38BDF8" alt="GitHub Stars"/></a>
+</p>
+
+<p>
+  <b>简体中文</b> · <a href="./README_EN.md">English</a> · <a href="./CHANGELOG.md">更新日志</a> · <a href="https://github.com/Lumen-Cici/quadrotor-autonomous-racing">前作：9D DOB-KF 自主竞速</a>
+</p>
+
+</div>
 
 基于 **MuJoCo 6-DOF 刚体物理引擎** 与 **纯 NumPy 神经网络** 实现的**随机风场下四旋翼无人机在线气动扰动预测、抗扰跟踪控制与十六门三维自主竞速系统**。
 
@@ -166,6 +176,13 @@ quadrotor-neural-wind-control/
 
 ---
 
+## 系列项目
+
+- **Part 1 — [quadrotor-autonomous-racing](https://github.com/Lumen-Cici/quadrotor-autonomous-racing)**：MuJoCo 三维圆环自主竞速（多速率 9D DOB-KF 状态与扰动估计 + 全局 Minimum-Jerk 切弯与 3D 环框避让 + LQR 内环逆动力学前馈）。
+- **Part 2 — 本仓库（quadrotor-neural-wind-control）**：升级至复杂随机阵风与 16 道矩形门/三层叠置塔门赛道，引入 $D_4$ 群等变 DAgger + 集成蒸馏神经网络前瞻预测与执行器抗饱和在线时间缩放。
+
+---
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE) — 觉得项目架构或实验对比有参考价值，欢迎点个 ⭐ Star！
